@@ -21,9 +21,9 @@ I build things that keep running without me watching them. Mostly Discord music 
 <!-- PROJECT_STATUS:START -->
 | Project | CI | Last push | Open |
 | --- | --- | --- | ---: |
-| [Melora-Java](https://github.com/Sharon-ctl/Melora-Java) | [Passing](https://github.com/Sharon-ctl/Melora-Java/actions/runs/46821863606) | 2026-11-17 | 2 |
-| [Melora.js](https://github.com/Sharon-ctl/Melora.js) | [Passing](https://github.com/Sharon-ctl/Melora.js/actions/runs/46820699053) | 2026-11-30 | 1 |
-| [Melora.py](https://github.com/Sharon-ctl/Melora.py) | [Passing](https://github.com/Sharon-ctl/Melora.py/actions/runs/46834778406) | 2026-12-02 | 0 |
+| [Melora-Java](https://github.com/Sharon-ctl/Melora-Java) | [Passing](https://github.com/Sharon-ctl/Melora-Java/actions/runs/47087618184) | 2026-11-17 | 2 |
+| [Melora.js](https://github.com/Sharon-ctl/Melora.js) | [Passing](https://github.com/Sharon-ctl/Melora.js/actions/runs/47085604202) | 2026-11-30 | 1 |
+| [Melora.py](https://github.com/Sharon-ctl/Melora.py) | [Passing](https://github.com/Sharon-ctl/Melora.py/actions/runs/47083841801) | 2026-12-02 | 0 |
 | [Online-fix-request-sending-dc-bot](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot) | [Passing](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot/actions/runs/43989659317) | 2026-11-17 | 0 |
 | [Sharon-ctl.github.io](https://github.com/Sharon-ctl/Sharon-ctl.github.io) | [Passing](https://github.com/Sharon-ctl/Sharon-ctl.github.io/actions/runs/46836049765) | 2026-12-02 | 0 |
 | [YT-Downloader-](https://github.com/Sharon-ctl/YT-Downloader-) | None | 2026-11-17 | 0 |
