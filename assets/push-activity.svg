@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img" aria-labelledby="title desc">
 <title id="title">Recent public push activity</title>
-<desc id="desc">32 recent public push events, grouped by weekday and by UTC hour.</desc>
+<desc id="desc">33 recent public push events, grouped by weekday and by UTC hour.</desc>
 <rect width="900" height="216" rx="18" fill="#111115"/>
 <rect x="0.5" y="0.5" width="899" height="215" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
 <text x="32" y="42" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">Push activity</text>
-<text x="32" y="62" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a">last 32 public pushes · UTC</text>
+<text x="32" y="62" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a">last 33 public pushes · UTC</text>
 <text x="32" y="92" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#71717a">BY WEEKDAY</text>
 <rect x="32" y="157" width="34" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="49" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Mon</text>
 <text x="49" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">0</text>
-<rect x="92" y="128" width="34" height="32" rx="3" fill="#ffffff" fill-opacity="0.78"/>
+<rect x="92" y="125" width="34" height="35" rx="3" fill="#ffffff" fill-opacity="0.82"/>
 <text x="109" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Tue</text>
 <text x="109" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">8</text>
-<rect x="152" y="156" width="34" height="4" rx="3" fill="#ffffff" fill-opacity="0.40"/>
+<rect x="152" y="156" width="34" height="4" rx="3" fill="#ffffff" fill-opacity="0.41"/>
 <text x="169" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Wed</text>
 <text x="169" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">1</text>
 <rect x="212" y="112" width="34" height="48" rx="3" fill="#ffffff" fill-opacity="1.00"/>
 <text x="229" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Thu</text>
-<text x="229" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">12</text>
-<rect x="272" y="148" width="34" height="12" rx="3" fill="#ffffff" fill-opacity="0.51"/>
+<text x="229" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">11</text>
+<rect x="272" y="147" width="34" height="13" rx="3" fill="#ffffff" fill-opacity="0.53"/>
 <text x="289" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Fri</text>
 <text x="289" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">3</text>
-<rect x="332" y="128" width="34" height="32" rx="3" fill="#ffffff" fill-opacity="0.78"/>
+<rect x="332" y="116" width="34" height="44" rx="3" fill="#ffffff" fill-opacity="0.94"/>
 <text x="349" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Sat</text>
-<text x="349" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">8</text>
+<text x="349" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">10</text>
 <rect x="392" y="157" width="34" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="409" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Sun</text>
 <text x="409" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">0</text>
@@ -47,11 +47,11 @@
 <rect x="685" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="690" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">12</text>
 <rect x="700" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
-<rect x="716" y="144" width="10" height="16" rx="3" fill="#ffffff" fill-opacity="0.57"/>
+<rect x="716" y="152" width="10" height="8" rx="3" fill="#ffffff" fill-opacity="0.46"/>
 <rect x="731" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="736" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">15</text>
 <rect x="746" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
-<rect x="762" y="144" width="10" height="16" rx="3" fill="#ffffff" fill-opacity="0.57"/>
+<rect x="762" y="128" width="10" height="32" rx="3" fill="#ffffff" fill-opacity="0.78"/>
 <rect x="777" y="144" width="10" height="16" rx="3" fill="#ffffff" fill-opacity="0.57"/>
 <text x="782" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">18</text>
 <rect x="793" y="136" width="10" height="24" rx="3" fill="#ffffff" fill-opacity="0.68"/>
