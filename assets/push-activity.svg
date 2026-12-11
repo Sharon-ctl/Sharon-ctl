@@ -15,12 +15,12 @@
 <rect x="152" y="124" width="34" height="36" rx="3" fill="#ffffff" fill-opacity="0.84"/>
 <text x="169" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Wed</text>
 <text x="169" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">9</text>
-<rect x="212" y="124" width="34" height="36" rx="3" fill="#ffffff" fill-opacity="0.84"/>
+<rect x="212" y="132" width="34" height="28" rx="3" fill="#ffffff" fill-opacity="0.73"/>
 <text x="229" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Thu</text>
-<text x="229" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">9</text>
-<rect x="272" y="148" width="34" height="12" rx="3" fill="#ffffff" fill-opacity="0.51"/>
+<text x="229" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">7</text>
+<rect x="272" y="140" width="34" height="20" rx="3" fill="#ffffff" fill-opacity="0.62"/>
 <text x="289" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Fri</text>
-<text x="289" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">3</text>
+<text x="289" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">5</text>
 <rect x="332" y="112" width="34" height="48" rx="3" fill="#ffffff" fill-opacity="1.00"/>
 <text x="349" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Sat</text>
 <text x="349" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#f4f4f6">12</text>
@@ -31,18 +31,18 @@
 <rect x="500" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="505" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">00</text>
 <rect x="515" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
-<rect x="531" y="150" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.48"/>
-<rect x="546" y="150" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.48"/>
+<rect x="531" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
+<rect x="546" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
 <text x="551" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">03</text>
-<rect x="562" y="155" width="10" height="5" rx="3" fill="#ffffff" fill-opacity="0.41"/>
+<rect x="562" y="150" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.48"/>
 <rect x="577" y="112" width="10" height="48" rx="3" fill="#ffffff" fill-opacity="1.00"/>
-<rect x="592" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
+<rect x="592" y="141" width="10" height="19" rx="3" fill="#ffffff" fill-opacity="0.61"/>
 <text x="597" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">06</text>
 <rect x="608" y="155" width="10" height="5" rx="3" fill="#ffffff" fill-opacity="0.41"/>
 <rect x="623" y="150" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.48"/>
 <rect x="639" y="141" width="10" height="19" rx="3" fill="#ffffff" fill-opacity="0.61"/>
 <text x="644" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">09</text>
-<rect x="654" y="155" width="10" height="5" rx="3" fill="#ffffff" fill-opacity="0.41"/>
+<rect x="654" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
 <rect x="669" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
 <rect x="685" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="690" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">12</text>
@@ -51,12 +51,12 @@
 <rect x="731" y="146" width="10" height="14" rx="3" fill="#ffffff" fill-opacity="0.54"/>
 <text x="736" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">15</text>
 <rect x="746" y="141" width="10" height="19" rx="3" fill="#ffffff" fill-opacity="0.61"/>
-<rect x="762" y="122" width="10" height="38" rx="3" fill="#ffffff" fill-opacity="0.87"/>
+<rect x="762" y="131" width="10" height="29" rx="3" fill="#ffffff" fill-opacity="0.74"/>
 <rect x="777" y="131" width="10" height="29" rx="3" fill="#ffffff" fill-opacity="0.74"/>
 <text x="782" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">18</text>
 <rect x="793" y="150" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.48"/>
-<rect x="808" y="141" width="10" height="19" rx="3" fill="#ffffff" fill-opacity="0.61"/>
-<rect x="823" y="155" width="10" height="5" rx="3" fill="#ffffff" fill-opacity="0.41"/>
+<rect x="808" y="155" width="10" height="5" rx="3" fill="#ffffff" fill-opacity="0.41"/>
+<rect x="823" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <text x="828" y="178" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa">21</text>
 <rect x="839" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>
 <rect x="854" y="157" width="10" height="3" rx="3" fill="#ffffff" fill-opacity="0.07"/>

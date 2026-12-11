@@ -24,7 +24,7 @@ I build things that keep running without me watching them. Mostly Discord music 
 | [daily-tools](https://github.com/Sharon-ctl/daily-tools) | [Passing](https://github.com/Sharon-ctl/daily-tools/actions/runs/47553239547) | 2026-12-05 | 0 |
 | [inHand-website](https://github.com/Sharon-ctl/inHand-website) | None | 2026-12-10 | 0 |
 | [Melora-Desk](https://github.com/Sharon-ctl/Melora-Desk) | [Passing](https://github.com/Sharon-ctl/Melora-Desk/actions/runs/48122785784) | 2026-12-08 | 0 |
-| [Melora-inHand](https://github.com/Sharon-ctl/Melora-inHand) | [Passing](https://github.com/Sharon-ctl/Melora-inHand/actions/runs/48704688131) | 2026-12-11 | 0 |
+| [Melora-inHand](https://github.com/Sharon-ctl/Melora-inHand) | [Action Required](https://github.com/Sharon-ctl/Melora-inHand/actions/runs/48827575692) | 2026-12-11 | 1 |
 | [Melora-Java](https://github.com/Sharon-ctl/Melora-Java) | [Passing](https://github.com/Sharon-ctl/Melora-Java/actions/runs/48693985379) | 2026-11-17 | 2 |
 | [Melora-Website](https://github.com/Sharon-ctl/Melora-Website) | None | 2026-12-08 | 0 |
 | [Melora.js](https://github.com/Sharon-ctl/Melora.js) | [Passing](https://github.com/Sharon-ctl/Melora.js/actions/runs/48692245997) | 2026-11-30 | 1 |
