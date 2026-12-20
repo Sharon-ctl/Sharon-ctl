@@ -31,7 +31,7 @@ I build things that keep running without me watching them. Mostly Discord music 
 | [Melora.py](https://github.com/Sharon-ctl/Melora.py) | [Passing](https://github.com/Sharon-ctl/Melora.py/actions/runs/50637804641) | 2026-12-15 | 1 |
 | [Online-fix-request-sending-dc-bot](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot) | [Passing](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot/actions/runs/43989659317) | 2026-11-17 | 0 |
 | [Sharon-ctl.github.io](https://github.com/Sharon-ctl/Sharon-ctl.github.io) | [Passing](https://github.com/Sharon-ctl/Sharon-ctl.github.io/actions/runs/46836049765) | 2026-12-02 | 0 |
-| [tbar11](https://github.com/Sharon-ctl/tbar11) | [Running](https://github.com/Sharon-ctl/tbar11/actions/runs/50658484835) | 2026-12-20 | 1 |
+| [tbar11](https://github.com/Sharon-ctl/tbar11) | [Passing](https://github.com/Sharon-ctl/tbar11/actions/runs/50676980072) | 2026-12-20 | 1 |
 | [YT-Downloader-](https://github.com/Sharon-ctl/YT-Downloader-) | None | 2026-11-17 | 0 |
 <!-- PROJECT_STATUS:END -->
 
