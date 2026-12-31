@@ -21,14 +21,15 @@ I build things that keep running without me watching them. Mostly Discord music 
 <!-- PROJECT_STATUS:START -->
 | Project | CI | Last push | Open |
 | --- | --- | --- | ---: |
+| [browser](https://github.com/Sharon-ctl/browser) | None | 2026-12-31 | 0 |
 | [daily-tools](https://github.com/Sharon-ctl/daily-tools) | [Passing](https://github.com/Sharon-ctl/daily-tools/actions/runs/47553239547) | 2026-12-05 | 0 |
 | [inHand-website](https://github.com/Sharon-ctl/inHand-website) | None | 2026-12-10 | 0 |
 | [Melora-Desk](https://github.com/Sharon-ctl/Melora-Desk) | [Passing](https://github.com/Sharon-ctl/Melora-Desk/actions/runs/48122785784) | 2026-12-08 | 0 |
 | [Melora-inHand](https://github.com/Sharon-ctl/Melora-inHand) | [Passing](https://github.com/Sharon-ctl/Melora-inHand/actions/runs/48896718428) | 2026-12-11 | 0 |
-| [Melora-Java](https://github.com/Sharon-ctl/Melora-Java) | [Passing](https://github.com/Sharon-ctl/Melora-Java/actions/runs/52791577694) | 2026-12-21 | 2 |
+| [Melora-Java](https://github.com/Sharon-ctl/Melora-Java) | [Passing](https://github.com/Sharon-ctl/Melora-Java/actions/runs/53001524160) | 2026-12-21 | 2 |
 | [Melora-Website](https://github.com/Sharon-ctl/Melora-Website) | None | 2026-12-08 | 0 |
-| [Melora.js](https://github.com/Sharon-ctl/Melora.js) | [Passing](https://github.com/Sharon-ctl/Melora.js/actions/runs/52789999242) | 2026-12-28 | 1 |
-| [Melora.py](https://github.com/Sharon-ctl/Melora.py) | [Passing](https://github.com/Sharon-ctl/Melora.py/actions/runs/52787366746) | 2026-12-29 | 1 |
+| [Melora.js](https://github.com/Sharon-ctl/Melora.js) | [Passing](https://github.com/Sharon-ctl/Melora.js/actions/runs/53000220824) | 2026-12-28 | 1 |
+| [Melora.py](https://github.com/Sharon-ctl/Melora.py) | [Passing](https://github.com/Sharon-ctl/Melora.py/actions/runs/53017608988) | 2026-12-31 | 1 |
 | [Online-fix-request-sending-dc-bot](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot) | [Passing](https://github.com/Sharon-ctl/Online-fix-request-sending-dc-bot/actions/runs/43989659317) | 2026-11-17 | 0 |
 | [Sharon-ctl.github.io](https://github.com/Sharon-ctl/Sharon-ctl.github.io) | [Passing](https://github.com/Sharon-ctl/Sharon-ctl.github.io/actions/runs/46836049765) | 2026-12-02 | 0 |
 | [UnCaps](https://github.com/Sharon-ctl/UnCaps) | None | 2026-12-30 | 0 |
