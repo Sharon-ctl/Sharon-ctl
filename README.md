@@ -21,7 +21,7 @@ I build things that keep running without me watching them. Mostly Discord music 
 <!-- PROJECT_STATUS:START -->
 | Project | CI | Last push | Open |
 | --- | --- | --- | ---: |
-| [browser](https://github.com/Sharon-ctl/browser) | None | 2026-12-31 | 0 |
+| [browser](https://github.com/Sharon-ctl/browser) | [Passing](https://github.com/Sharon-ctl/browser/actions/runs/53097098456) | 2027-01-01 | 0 |
 | [daily-tools](https://github.com/Sharon-ctl/daily-tools) | [Passing](https://github.com/Sharon-ctl/daily-tools/actions/runs/47553239547) | 2026-12-05 | 0 |
 | [inHand-website](https://github.com/Sharon-ctl/inHand-website) | None | 2026-12-10 | 0 |
 | [Melora-Desk](https://github.com/Sharon-ctl/Melora-Desk) | [Passing](https://github.com/Sharon-ctl/Melora-Desk/actions/runs/48122785784) | 2026-12-08 | 0 |
